@@ -65,7 +65,7 @@ RUN dpkg --add-architecture i386 && \
     rm -rf /var/lib/apt/lists/*
 
 # Install BYOND Engine
-ENV BYOND_VERSION=516.1693
+ENV BYOND_VERSION=516.1694
 
 RUN BYOND_MAJOR="${BYOND_VERSION%%.*}" \
     && curl "https://byond-builds.dm-lang.org/${BYOND_MAJOR}/${BYOND_VERSION}_byond_linux.zip" -o byond.zip \
